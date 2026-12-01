@@ -10,7 +10,7 @@ Tooling: [toolchain.md](toolchain.md). What a test is: [testing.md](testing.md).
 
 ## Shared workflows
 
-Workflows every repository needs live in `blacklanternsecurity/.github` and are called, not copied. See [principles.md](principles.md).
+Workflows every repository needs live in `blacklanternsecurity/release-workflows` and are called, not copied. See [principles.md](principles.md).
 
 ```yaml
 jobs:
