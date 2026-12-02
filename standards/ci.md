@@ -10,12 +10,12 @@ Tooling: [toolchain.md](toolchain.md). What a test is: [testing.md](testing.md).
 
 ## Shared workflows
 
-Workflows every repository needs live in `blacklanternsecurity/.github` and are called, not copied. See [principles.md](principles.md).
+Workflows every repository needs live in `blacklanternsecurity/release-workflows` and are called, not copied. See [principles.md](principles.md).
 
 ```yaml
 jobs:
   cla:
-    uses: blacklanternsecurity/.github/.github/workflows/cla-reusable.yml@<full-40-character-sha>
+    uses: blacklanternsecurity/release-workflows/.github/workflows/cla-reusable.yml@<full-40-character-sha>
 ```
 
 Repository-specific workflows stay put. Publishing paths genuinely differ between registries.
