@@ -13,7 +13,7 @@ Bump a pin deliberately, in a commit that also fixes what the new version breaks
 | Tests | [pytest](https://docs.pytest.org/) with pytest-asyncio |
 | Versions | 3.11 through 3.14 |
 
-- `requires-python = ">=3.11"`. Python 3.10 reached end of life on 2026-10-01, and patched releases of some dependencies no longer support it (dnspython 2.9). A repository still allowing 3.10 raises its floor in its next pull request into `dev` that touches dependencies.
+- `requires-python = ">=3.11.5"`. Python 3.10 reached end of life on 2026-10-01, and patched releases of some dependencies no longer support it (dnspython 2.9 needs 3.11; soupsieve 3.0.2 and later need 3.11.5). A lower floor makes the lock keep the vulnerable release for those interpreters. A repository still allowing 3.10 raises its floor in its next pull request into `dev` that touches dependencies.
 - Pin `ruff` with `==`, never `>=`. A floor lets a new release change formatting with no commit to review.
 - ruff only. No black, no isort, no flake8.
 - Install pre-commit hooks: `uv sync --group dev && uv run pre-commit install`.
