@@ -8,7 +8,7 @@
 
 | Concern | This repository |
 |---|---|
-| Language | [Python 3.10 through 3.14 / Rust, edition 2024] |
+| Language | [Python / Rust]; versions and edition per [toolchain.md](https://github.com/blacklanternsecurity/.github/blob/main/standards/toolchain.md) |
 | Package manager | [uv / cargo] |
 | Lint and format | [ruff, pinned in pyproject.toml / clippy and rustfmt, pinned in rust-toolchain.toml] |
 | Tests | [pytest / cargo test] |
